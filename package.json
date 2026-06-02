@@ -1,0 +1,23 @@
+{
+  "name": "codementor-backend",
+  "version": "1.0.0",
+  "description": "Backend API para el chat de IA de CodeMentor - Clases de Programación & ML",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "chat",
+    "openai",
+    "codementor",
+    "clases"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "openai": "^4.104.0"
+  }
+}
