@@ -19,7 +19,9 @@ const app = express();                    // Crea la aplicación Express
 const PORT = process.env.PORT || 3000;    // Puerto del servidor (default: 3000)
 
 // ---- MIDDLEWARES ----
-app.use(cors());                          // Habilita CORS para que el frontend pueda consultar la API
+app.use(cors({
+    origin: 'https://webdocenteconchatbot.netlify.app'
+}));                           // Habilita CORS para que el frontend pueda consultar la API
 app.use(express.json());                  // Habilita el parseo de JSON en el body de las peticiones
 
 // ---- CLIENTE OPENAI ----
